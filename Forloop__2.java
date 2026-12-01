@@ -1,0 +1,18 @@
+package automationbatch72;
+
+public class Forloop__2 
+{
+	public static void main(String[] args) 
+	{
+		for(int j=1;j<=12;j++)
+		{
+			for(int i=1;i<=30;i++)
+			{
+				System.out.println("Month->"+j);
+				System.out.println("Date->"+i);
+			}
+		}
+		
+	}
+
+}
